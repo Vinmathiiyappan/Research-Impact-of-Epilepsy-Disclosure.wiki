@@ -44,9 +44,7 @@ This research leverages **Large Language Model (LLM)-assisted text analysis** on
 
 ## **How to Cite This Research**
 If using this research, please reference:
-> Iyappan, V., & Team. (2024). *Impact of Epilepsy Disclosure or Concealment on Workplace using Large Language Models*. GitHub Wiki.
-
----
+Iyappan, V., & Team. (2024). *Impact of Epilepsy Disclosure or Concealment on Workplace using Large Language Models*. GitHub Wiki. Retrieved February 17, 2024, from https://github.com/Vinmathiiyappan/Research-Impact-of-Epilepsy-Disclosure/wiki
 
 ## **Next Steps**
 - **Expanding Data Collection**: Scraping more Reddit forums and workplace-related discussion boards.
